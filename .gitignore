@@ -1,0 +1,25 @@
+# Build results
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio cache / user files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+
+# JetBrains Rider / VS Code
+.idea/
+.vscode/
+
+# NuGet / Packages
+*.nupkg
+packages/
+
+# OS files
+Thumbs.db
+.DS_Store
